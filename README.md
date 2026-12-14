@@ -1,0 +1,1 @@
+# Manual for using programmers based on the CH341A chip
